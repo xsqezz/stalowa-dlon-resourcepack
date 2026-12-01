@@ -1,0 +1,20 @@
+Stalowa Dłoń - paczka zasobów (Minecraft Java 1.21.11)
+
+LINK DO POBRANIA (wklej do resource-pack w server.properties):
+https://raw.githubusercontent.com/xsqezz/stalowa-dlon-resourcepack/main/StalowaDlon-ResourcePack.zip
+
+SHA-1:
+13266c8ab177cf523c0464c65566caa285a0cc0d
+
+Wpisz w server.properties (dwukropki trzeba poprzedzić ukośnikiem, tak jak niżej):
+
+resource-pack=https\://raw.githubusercontent.com/xsqezz/stalowa-dlon-resourcepack/main/StalowaDlon-ResourcePack.zip
+resource-pack-sha1=13266c8ab177cf523c0464c65566caa285a0cc0d
+require-resource-pack=false
+
+Potem zrestartuj serwer. Gracze dostaną propozycję pobrania paczki przy wejściu.
+(Ustaw require-resource-pack=true, jeśli chcesz ją wymusić.)
+
+Ręcznie bez serwera: pobierz StalowaDlon-ResourcePack.zip i wrzuć go do .minecraft/resourcepacks.
+
+Po aktualizacji paczki zmienia się SHA-1 - wtedy podmień go w server.properties na nowy z tego pliku.
