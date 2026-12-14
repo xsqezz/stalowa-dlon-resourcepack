@@ -4,7 +4,7 @@ LINK DO POBRANIA (wklej do resource-pack w server.properties):
 https://raw.githubusercontent.com/xsqezz/stalowa-dlon-resourcepack/main/StalowaDlon-ResourcePack.zip
 
 SHA-1:
-5e2ce5308b7892cfa8aa60e47e3a6bd6d2fe5e61
+b3c2a1d20713e93508299c3a21d56098e35bcdce
 
 ID paczki (UUID, stały - nie zmieniaj go przy aktualizacjach, wtedy klient podmieni starą wersję):
 2b099975-f73d-4ac5-9f0d-f021a015f0bd
@@ -12,7 +12,7 @@ ID paczki (UUID, stały - nie zmieniaj go przy aktualizacjach, wtedy klient podm
 Wpisz w server.properties (dwukropki w wartościach trzeba poprzedzić ukośnikiem, tak jak niżej):
 
 resource-pack=https\://raw.githubusercontent.com/xsqezz/stalowa-dlon-resourcepack/main/StalowaDlon-ResourcePack.zip
-resource-pack-sha1=5e2ce5308b7892cfa8aa60e47e3a6bd6d2fe5e61
+resource-pack-sha1=b3c2a1d20713e93508299c3a21d56098e35bcdce
 resource-pack-id=2b099975-f73d-4ac5-9f0d-f021a015f0bd
 resource-pack-prompt={"text"\:"Stalowa Dłoń: paczka z modelem rękawicy i przepychacza","color"\:"aqua"}
 require-resource-pack=false

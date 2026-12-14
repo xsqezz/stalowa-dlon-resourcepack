@@ -1,6 +1,6 @@
 # Stalowa Dłoń - paczka zasobów
 
-Paczka zasobów (Minecraft Java 1.21.11) do pluginu **Stalowa Dłoń (Legendarka)**: kamienna rękawica ze złotymi i niebieskimi detalami oraz mankietem do połowy ręki, model pocisku (przepychacz) i złoty słup światła Kręgu Nieśmiertelności.
+Paczka zasobów (Minecraft Java 1.21.11) do pluginu **Stalowa Dłoń (Legendarka)**: kamienna rękawica ze złotymi okuciami i niebieskim klejnotem otoczonym jasnymi kryształami, model pocisku (przepychacz) i złoty słup światła Kręgu Nieśmiertelności.
 
 - Plik: [`StalowaDlon-ResourcePack.zip`](StalowaDlon-ResourcePack.zip)
 - Linki, SHA-1 i gotowe linie do `server.properties`: [`resource-pack.txt`](resource-pack.txt)
